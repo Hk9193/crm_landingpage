@@ -4,7 +4,7 @@ This one-page site describes Pipelix CRM and lets potential clients request a de
 
 ## Develop locally
 
-Use Node.js 24. Run `npm ci`, `npm run build`, and `npm test`. Run `npm run dev` to preview the site and a temporary local database.
+Use Node.js 24. Run `npm ci`, `npm run build`, and `npm test`. Run `npm run dev` to preview the site and a temporary local database. The development server listens on all network interfaces and prints LAN URLs, so another device on the same network can open the displayed `http://192.168.x.x:5173` address. If Windows Firewall prompts for access, allow Node.js on private networks.
 
 ## Demo requests
 
